@@ -1,15 +1,15 @@
 # ⚡ VRAX
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=F75C7E&center=true&vCenter=true&width=600&lines=The+Ultimate+Security+Platform;18+Years+Old.+30,000+Lines.+0+Help.;Everything+You+Need+In+One+Place;Built+By+Passion.+Not+By+A+Team." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=F75C7E&center=true&vCenter=true&width=600&lines=The+Ultimate+Security+Platform;+40,000+Lines.+0+Help.;Everything+You+Need+In+One+Place;Built+By+Passion.+Not+By+A+Team." alt="Typing SVG" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-1.0.0-FF1B1B?style=for-the-badge&logo=github&logoColor=white">
   <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white">
   <img src="https://img.shields.io/badge/Language-C%23-239120?style=for-the-badge&logo=csharp&logoColor=white">
-  <img src="https://img.shields.io/badge/Built%20By-18%20Year%20Old-FF69B4?style=for-the-badge&logo=heart&logoColor=white">
-  <img src="https://img.shields.io/badge/Lines-30%2B%20Thousand-success?style=for-the-badge&logo=codefactor&logoColor=white">
+  <img src="https://img.shields.io/badge/Built%20with-%20love%20-FF69B4?style=for-the-badge&logo=heart&logoColor=white">
+  <img src="https://img.shields.io/badge/Lines-40%2B%20Thousand-success?style=for-the-badge&logo=codefactor&logoColor=white">
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 **...all wrapped in a beautiful, dark, tactical interface that actually LOOKS good.**
 
-VRAX isn't just another security tool. It's a **statement**. It's what happens when an 18-year-old gets tired of switching between 50 different tools and decides to build the ultimate weapon instead.
+VRAX isn't just another security tool. It's a **statement**. It's what happens when an someone gets tired of switching between 50 different tools and decides to build the ultimate weapon instead.
 
 ---
 
@@ -56,6 +56,7 @@ VRAX isn't just another security tool. It's a **statement**. It's what happens w
 | **DNS Enumeration** | A, AAAA, MX, TXT, NS, SOA records |
 | **HTTP Header Analysis** | Security headers, server info, cookies |
 | **Real-time Results** | Updates as they scan, not after |
+<img width="1917" height="990" alt="mainwindow" src="https://github.com/user-attachments/assets/bd945155-c52e-4792-bfef-ef2158d4a77d" />
 
 </details>
 
@@ -72,9 +73,11 @@ VRAX isn't just another security tool. It's a **statement**. It's what happens w
 | **Decoder** | URL, Base64, HTML, hex encoding/decoding |
 | **Comparer** | Side-by-side diff analysis of requests/responses |
 | **History** | Complete log with search/filter/export |
-| **Match/Replace** | Auto-modify traffic with custom rules |
 
-**Yes, this is literally Burp Suite. But better. And free. And built by someone who actually USES Burp.**
+
+**Yes, this is literally Burp Suite. And free. And built by someone who actually USES Burp.**
+<img width="1915" height="998" alt="intercept" src="https://github.com/user-attachments/assets/565b4424-1beb-4375-a9d3-bc8f60dc1820" />
+
 
 </details>
 
@@ -87,8 +90,6 @@ VRAX isn't just another security tool. It's a **statement**. It's what happens w
 
 **What Makes It Special:**
 - **Real-time attempt tracking** (watch credentials get cracked LIVE)
-- **Auto-shell on success** - click found credentials → instant interactive shell
-- **Thread control** - adjust concurrency on the fly
 - **Stop-on-success** - saves time and bandwidth
 - **Progress metrics** - attempts/sec, time remaining, success rate
 
@@ -98,6 +99,7 @@ VRAX isn't just another security tool. It's a **statement**. It's what happens w
 - Telnet: Raw socket access
 - MySQL/PostgreSQL: Direct database queries
 - RDP: Connection launching
+<img width="1911" height="991" alt="bruteforce" src="https://github.com/user-attachments/assets/54556ad6-b28a-4ac6-aee6-f727d2ce3509" />
 
 </details>
 
@@ -125,26 +127,21 @@ VRAX isn't just another security tool. It's a **statement**. It's what happens w
 
 **Email Intelligence:**
 - Format validation
-- Domain existence
 - Disposable detection
-- Gravatar profile
 - Breach checking (HIBP, DeHashed, LeakCheck)
 - Pastebin monitoring
-- Associated account discovery
 
 **Phone Intelligence:**
 - Country/carrier detection
-- Geolocation
 - Spam reputation
 - Social media presence
-- Owner info (where available)
 - VoIP detection
 
 **Username Intelligence:**
 - Cross-platform presence (50+ sites)
 - Username variation generation
-- Real name extraction
-- Account age tracking
+
+<img width="1908" height="986" alt="OSINT" src="https://github.com/user-attachments/assets/b86eac7b-f03b-4eb4-838b-1e20358f0821" />
 
 </details>
 
@@ -175,13 +172,12 @@ Node.js | C# | Go | Rust
 - Comment insertion between tokens
 - Character substitution (`a` → `@`, `e` → `3`)
 - Hex-encoded keywords
-- String concatenation
-- Null byte injection
 
 **Polyglot Generation:**
 - Payloads hidden in JPEG, PNG, GIF, PDF
 - Magic byte preservation
 - MIME type spoofing
+<img width="1910" height="1001" alt="payload" src="https://github.com/user-attachments/assets/d816e2f1-e0bb-4787-ba4f-d4b22d248db3" />
 
 </details>
 
@@ -251,11 +247,12 @@ Node.js | C# | Go | Rust
 **...and 50+ more across Mobile, macOS, IoT, and Hardware**
 
 *Each technique includes: CVE, difficulty rating, enumeration commands, step-by-step exploitation, and next steps*
+<img width="1918" height="992" alt="privilageesc" src="https://github.com/user-attachments/assets/7730444b-a081-4fd5-a2d7-e729de24b6e9" />
 
 </details>
 
 <details>
-<summary><b>🔑 HASH CRACKER (THE SPEED DEMON)</b></summary>
+<summary><b>🔑 HASH CRACKER</b></summary>
 <br>
 
 **Algorithms:**
@@ -265,19 +262,14 @@ Node.js | C# | Go | Rust
 - bcrypt
 
 **Features:**
-- Multi-threaded (uses ALL your CPU cores)
+- Multi-threaded
 - Mutation engine (number appends, special chars, case variations)
 - Real-time hash rate display
 - Progress tracking
 - Batch processing
 - Result caching
 - Fallback bruteforce mode
-
-**Performance:**
-- MD5: ~10 million/sec (on modern CPU)
-- SHA1: ~5 million/sec
-- NTLM: ~15 million/sec
-- WPA2: ~50k/sec (PBKDF2 limited)
+<img width="1920" height="995" alt="hash" src="https://github.com/user-attachments/assets/f6bc8906-8d7b-4b40-9cd5-7591289b5782" />
 
 </details>
 
@@ -288,7 +280,6 @@ Node.js | C# | Go | Rust
 **File Analysis:**
 - Magic byte detection
 - MIME type identification
-- Entropy calculation (find encrypted/compressed data)
 - Hash computation (MD5, SHA1, SHA256, SHA512, CRC32)
 - Metadata extraction (EXIF, document properties)
 
@@ -298,20 +289,13 @@ Node.js | C# | Go | Rust
 - Live editing with hash recalculation
 - Configurable bytes per line
 
-**IOC Extraction:**
-- IPv4 addresses
-- Domain names
-- URLs
-- Email addresses
-- File paths (Windows/Unix)
-- Registry keys
-
 **Supported File Types:**
 - Executables (PE, ELF)
 - Documents (PDF, Office)
 - Images (JPG, PNG, GIF, BMP)
 - Archives (ZIP, RAR, 7z)
 - Network captures (PCAP)
+<img width="1902" height="998" alt="picanalyze" src="https://github.com/user-attachments/assets/4345afcb-a63f-4ea1-aa37-0d05f28da215" />
 
 </details>
 
@@ -329,6 +313,7 @@ Node.js | C# | Go | Rust
 - Hover tooltips with details
 - Click-to-inspect functionality
 - Export as image/report
+<img width="1916" height="996" alt="graphicview" src="https://github.com/user-attachments/assets/8384a609-58d6-4bb1-8322-d4d9b3e7ccc3" />
 
 *See your target like never before.*
 
@@ -345,6 +330,7 @@ Node.js | C# | Go | Rust
 - Recursive scanning
 - Response size/time analysis
 - Real-time results grid
+<img width="1917" height="990" alt="directory" src="https://github.com/user-attachments/assets/469a5e69-c7df-42c2-9730-162e02687061" />
 
 </details>
 
@@ -359,6 +345,7 @@ Node.js | C# | Go | Rust
 - Session persistence
 - Encrypted communication
 - Stealth mode options
+<img width="1907" height="990" alt="reverseshell" src="https://github.com/user-attachments/assets/63024593-828f-4ee8-9e2c-72db3150cee2" />
 
 </details>
 
@@ -383,7 +370,7 @@ Node.js | C# | Go | Rust
 - Confidence scoring
 - False positive reduction
 - Risk rating
-
+<img width="1902" height="998" alt="vraxscanner" src="https://github.com/user-attachments/assets/ad06901e-f6a0-464d-9a80-fb5aae35537d" />
 </details>
 
 <details>
@@ -398,6 +385,7 @@ Node.js | C# | Go | Rust
 - Screenshot embedding
 - Export to PDF
 - Custom branding options
+<img width="1913" height="1000" alt="report" src="https://github.com/user-attachments/assets/6115abc9-cfff-44ef-8969-f77eee2fe836" />
 
 </details>
 
@@ -414,7 +402,7 @@ Node.js | C# | Go | Rust
 - Reconnaissance Techniques
 - Report Writing
 - And much more...
-
+- <img width="1917" height="996" alt="knowledgebase" src="https://github.com/user-attachments/assets/7c10539a-f892-411e-ab64-a47b2ec8836e" />
 *Learn while you hack.*
 
 </details>
@@ -466,11 +454,12 @@ Node.js | C# | Go | Rust
 ## 🚀 Quick Start (30 Seconds)
 
 ```bash
-# 1. Download the latest release
-# 2. Extract anywhere
-# 3. Install windowsdesktop-runtime-10.0.3-win-x64
-# 4. Right-click VRAX.exe → Run as administrator
-# 5. Enter target → Start scanning
+# 1. Turn off windows defender
+# 2. Download the zip
+# 3. Extract anywhere
+# 4. Install windowsdesktop-runtime-10.0.3-win-x64
+# 5. Right-click VRAX.exe → Run as administrator
+# 6. Enter target → Start scanning
 ```
 
 ---
